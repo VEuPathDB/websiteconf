@@ -56,6 +56,7 @@ q2.toxodb.org                   genomicsdb_devn    userdb_devn      acctdbN     
 q2.trichdb.org                  genomicsdb_devn    userdb_devn      acctdbN         wdk_tvag_qa       wdk_tvag_qa     webpatch        veupathSite           master
 q2.tritrypdb.org                genomicsdb_devn    userdb_devn      acctdbN         wdk_tryp_qa       wdk_tryp_qa     webpatch        veupathSite           master
 q2.fungidb.org                  genomicsdb_devn    userdb_devn      acctdbN         wdk_fung_qa       wdk_fung_qa     webpatch        veupathSite           master
+q2.helminthdb.org               genomicsdb_devn    userdb_devn      acctdbN         wdk_helm_qa       wdk_helm_qa     webpatch        veupathSite           master
 q2.hostdb.org                   genomicsdb_devn    userdb_devn      acctdbN         wdk_host_qa       wdk_host_qa     webpatch        veupathSite           master
 q2.vectorbase.org               genomicsdb_devn    userdb_devn      acctdbN         wdk_vect_qa       wdk_vect_qa     webpatch        veupathSite           master
 q2.veupathdb.org                genomicsdb_devn    userdb_devn      acctdbN         wdk_eupa_qa       wdk_eupa_qa     webpatch        veupathSite           master
