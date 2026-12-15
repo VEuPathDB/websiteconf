@@ -34,6 +34,12 @@ def get_custom_yaml(f):
 
     return data
 
+def to_https(url):
+    """ convert git@github.com:Org/Repo.git to https://github.com/Org/Repo.git """
+    prefix = "git@github.com:"
+    if url and url.startswith(prefix):
+        return "https://github.com/" + url[len(prefix):]
+    return url
 
 def main(args):
 
@@ -92,6 +98,9 @@ def main(args):
             # overwritten on the next loop
             site_config[row['site']]['scm_conf'] = deepcopy(scm_conf)
 
+            #replace git with https scheme
+            for repo in site_config[row['site']]['scm_conf']:
+                repo['url'] = to_https(repo.get('url'))
 
     output = ruamel.yaml.dump({'site_config': site_config}, default_flow_style=False)
     if args.outfile:
