@@ -105,7 +105,7 @@ w2.amoebadb.org                 genomicsdb_072n    userdb_prodn      acctdbN    
 w2.cryptodb.org                 genomicsdb_072n    userdb_prodn      acctdbN        wdk_cryp_prod     wdk_cryp_prod   webwww          veupathSite       api-build-72
 w2.fungidb.org                  genomicsdb_072n    userdb_prodn      acctdbN        wdk_fung_prod     wdk_fung_prod   webwww          veupathSite       api-build-72
 w2.giardiadb.org                genomicsdb_072n    userdb_prodn      acctdbN        wdk_giar_prod     wdk_giar_prod   webwww          veupathSite       api-build-72
-w1.helminthdb.org               genomicsdb_072n    userdb_prods      acctdbS        wdk_helm_prod     wdk_helm_prod   webwww          veupathSite       api-build-72
+w2.helminthdb.org               genomicsdb_072n    userdb_prodn      acctdbN        wdk_helm_prod     wdk_helm_prod   webwww          veupathSite       api-build-72
 w2.hostdb.org                   genomicsdb_072n    userdb_prodn      acctdbN        wdk_host_prod     wdk_host_prod   webwww          veupathSite       api-build-72
 w2.microsporidiadb.org          genomicsdb_072n    userdb_prodn      acctdbN        wdk_micr_prod     wdk_micr_prod   webwww          veupathSite       api-build-72
 w2.piroplasmadb.org             genomicsdb_072n    userdb_prodn      acctdbN        wdk_piro_prod     wdk_piro_prod   webwww          veupathSite       api-build-72
